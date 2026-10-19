@@ -102,3 +102,7 @@ Lingo.dev guidance is based on the [lingo.dev](https://github.com/lingodotdev/li
 ## License
 
 [MIT](LICENSE)
+
+## Author
+
+Made by [Sergey Moloman](https://moloman.dev), AI product engineer.
