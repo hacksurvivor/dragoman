@@ -2,6 +2,10 @@
 
 **Localization for Claude that checks its own work.**
 
+<p align="center">
+  <img src="assets/dragoman-hero.jpg" alt="Dragoman optical localization splitter" width="100%">
+</p>
+
 A dragoman was the interpreter and guide at the Ottoman court: the person who made sure what was said in one language arrived intact in another. This plugin does that job for apps. It sets up i18n, moves hardcoded strings into message files, translates them, and then verifies every translation mechanically instead of trusting the model.
 
 ```text
